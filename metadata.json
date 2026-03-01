@@ -1,0 +1,5 @@
+{
+  "name": "Remix: GEM SERIES TV",
+  "description": "An application for browsing and watching films and TV series. It features a dynamic home screen slider, a grid of films, and a playlist-based video player with ad integration. Users can manage content through a simple admin panel.",
+  "requestFramePermissions": []
+}
